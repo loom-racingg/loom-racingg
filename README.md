@@ -50,4 +50,3 @@ He was fast. Then came the crash. Now there are bills, a sick mom and one way ou
 | Online | Rust (Axum) server with PostgreSQL |
 | Accounts and money | Privy wallets on Solana |
 
-<sub>Loom Racing is experimental and still being built.</sub>
