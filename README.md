@@ -49,6 +49,5 @@ He was fast. Then came the crash. Now there are bills, a sick mom and one way ou
 | Game | TypeScript and Vite |
 | Online | Rust (Axum) server with PostgreSQL |
 | Accounts and money | Privy wallets on Solana |
-| Hosting | Vercel and Railway |
 
 <sub>Loom Racing is experimental and still being built.</sub>
