@@ -42,7 +42,7 @@ He was fast. Then came the crash. Now there are bills, a sick mom and one way ou
 
 ## Under the hood
 
-| | |
+| Part | Built with |
 |---|---|
 | Rendering | Three.js (WebGL), with our own cel shading |
 | Physics | Rust and Rapier, compiled to WebAssembly |
